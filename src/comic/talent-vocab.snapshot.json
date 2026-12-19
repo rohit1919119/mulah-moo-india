@@ -2211,6 +2211,287 @@
           "required": true
         }
       }
+    },
+    {
+      "slug": "content_researcher",
+      "label": "Content Researcher",
+      "hint": "People who find and prove the material — topics, sourced briefs, fact-checks, archive",
+      "specialisations": [
+        {
+          "slug": "topic_research",
+          "label": "Topic & idea research"
+        },
+        {
+          "slug": "script_dossiers",
+          "label": "Script research & dossiers"
+        },
+        {
+          "slug": "fact_checking",
+          "label": "Fact-checking"
+        },
+        {
+          "slug": "competitor_outliers",
+          "label": "Competitor & outlier analysis"
+        },
+        {
+          "slug": "trend_tracking",
+          "label": "Trend & news tracking"
+        },
+        {
+          "slug": "primary_sources",
+          "label": "Primary sources, data & records"
+        },
+        {
+          "slug": "guest_research",
+          "label": "Guest & interview research"
+        },
+        {
+          "slug": "archive_footage",
+          "label": "Archive footage & image sourcing"
+        },
+        {
+          "slug": "audience_research",
+          "label": "Audience & comment research"
+        }
+      ],
+      "form": {
+        "steps": [
+          {
+            "title": "What kind of research do you do?",
+            "hint": null,
+            "questions": [
+              {
+                "key": "specialisations",
+                "prompt": "Research focus",
+                "hint": "Pick all that apply.",
+                "placeholder": null,
+                "required": true,
+                "input": "choice",
+                "multiple": true,
+                "options": [
+                  {
+                    "value": "topic_research",
+                    "label": "Topic & idea research"
+                  },
+                  {
+                    "value": "script_dossiers",
+                    "label": "Script research & dossiers"
+                  },
+                  {
+                    "value": "fact_checking",
+                    "label": "Fact-checking"
+                  },
+                  {
+                    "value": "competitor_outliers",
+                    "label": "Competitor & outlier analysis"
+                  },
+                  {
+                    "value": "trend_tracking",
+                    "label": "Trend & news tracking"
+                  },
+                  {
+                    "value": "primary_sources",
+                    "label": "Primary sources, data & records"
+                  },
+                  {
+                    "value": "guest_research",
+                    "label": "Guest & interview research"
+                  },
+                  {
+                    "value": "archive_footage",
+                    "label": "Archive footage & image sourcing"
+                  },
+                  {
+                    "value": "audience_research",
+                    "label": "Audience & comment research"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Which subjects do you know well?",
+            "hint": null,
+            "questions": [
+              {
+                "key": "subjects",
+                "prompt": "Subjects",
+                "hint": null,
+                "placeholder": null,
+                "required": true,
+                "input": "choice",
+                "multiple": true,
+                "options": [
+                  {
+                    "value": "Business & finance",
+                    "label": "Business & finance"
+                  },
+                  {
+                    "value": "Tech & AI",
+                    "label": "Tech & AI"
+                  },
+                  {
+                    "value": "Science",
+                    "label": "Science"
+                  },
+                  {
+                    "value": "Health",
+                    "label": "Health"
+                  },
+                  {
+                    "value": "History",
+                    "label": "History"
+                  },
+                  {
+                    "value": "News & politics",
+                    "label": "News & politics"
+                  },
+                  {
+                    "value": "True crime & law",
+                    "label": "True crime & law"
+                  },
+                  {
+                    "value": "Pop culture",
+                    "label": "Pop culture"
+                  },
+                  {
+                    "value": "Sport",
+                    "label": "Sport"
+                  },
+                  {
+                    "value": "Travel & food",
+                    "label": "Travel & food"
+                  },
+                  {
+                    "value": "Self-improvement",
+                    "label": "Self-improvement"
+                  }
+                ]
+              },
+              {
+                "key": "handover",
+                "prompt": "What do you usually hand over?",
+                "hint": null,
+                "placeholder": null,
+                "required": true,
+                "input": "choice",
+                "multiple": true,
+                "options": [
+                  {
+                    "value": "A topic list",
+                    "label": "A topic list"
+                  },
+                  {
+                    "value": "A sourced brief",
+                    "label": "A sourced brief"
+                  },
+                  {
+                    "value": "A full research dossier",
+                    "label": "A full research dossier"
+                  },
+                  {
+                    "value": "A fact-checked script",
+                    "label": "A fact-checked script"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Where do you dig?",
+            "hint": null,
+            "questions": [
+              {
+                "key": "software",
+                "prompt": "Research tools",
+                "hint": "Optional — pick any.",
+                "placeholder": null,
+                "required": false,
+                "input": "choice",
+                "multiple": true,
+                "options": [
+                  {
+                    "value": "google_workspace",
+                    "label": "Google Workspace"
+                  },
+                  {
+                    "value": "notion",
+                    "label": "Notion"
+                  },
+                  {
+                    "value": "airtable",
+                    "label": "Airtable"
+                  },
+                  {
+                    "value": "vidiq",
+                    "label": "vidIQ"
+                  },
+                  {
+                    "value": "one_of_ten",
+                    "label": "1of10"
+                  },
+                  {
+                    "value": "viewstats",
+                    "label": "ViewStats"
+                  },
+                  {
+                    "value": "google_trends",
+                    "label": "Google Trends"
+                  },
+                  {
+                    "value": "google_scholar",
+                    "label": "Google Scholar"
+                  },
+                  {
+                    "value": "notebooklm",
+                    "label": "NotebookLM"
+                  },
+                  {
+                    "value": "perplexity",
+                    "label": "Perplexity"
+                  },
+                  {
+                    "value": "semrush",
+                    "label": "Semrush"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Whose videos have you researched?",
+            "hint": "Both optional.",
+            "questions": [
+              {
+                "key": "researched_for",
+                "prompt": "Channels, shows or creators you've researched for",
+                "hint": null,
+                "placeholder": "e.g. a 1M-subscriber finance channel — topics and fact-checks, 2023–25",
+                "required": false,
+                "input": "longtext",
+                "multiple": false,
+                "options": []
+              },
+              {
+                "key": "research_samples",
+                "prompt": "Briefs or dossiers you can share (one link per line)",
+                "hint": null,
+                "placeholder": "https://…",
+                "required": false,
+                "input": "links",
+                "multiple": false,
+                "options": []
+              }
+            ]
+          }
+        ],
+        "work": {
+          "label": "A research sample — a brief, dossier or source list",
+          "placeholder": "https://…",
+          "missing": "Add a link to your research — a brief, a dossier or a source list.",
+          "required": true
+        }
+      }
     }
   ],
   "experienceBands": [
